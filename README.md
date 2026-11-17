@@ -1,8 +1,12 @@
-# Portfolio de Data Science
+# Proyectos de datos
 
 **Sabrina Benedetto** · Economista · Auditoría del sector público · Ciencia de datos
 
-Proyectos desarrollados durante la carrera de Data Science de **Coderhouse**, ordenados según el recorrido de aprendizaje: del primer modelo de clasificación al procesamiento de lenguaje natural (NLP) y deep learning.
+Repositorio con mis trabajos de análisis de datos, Python y Machine Learning: proyectos de formación.
+
+## Formación: carrera de Data Science (Coderhouse)
+
+Ordenados según el recorrido de aprendizaje: del primer modelo de clasificación al procesamiento de lenguaje natural (NLP) y el deep learning.
 
 | # | Proyecto | Pregunta | Técnicas principales |
 |---|----------|----------|----------------------|
@@ -16,4 +20,4 @@ Python · pandas · NumPy · scikit-learn · XGBoost · TensorFlow/Keras · PyTo
 
 ## Cómo ver los proyectos
 
-Cada carpeta tiene un README con el resumen del proyecto y el notebook completo (`.ipynb`), que GitHub muestra directamente en el navegador, con el código, los gráficos y los resultados.
+Cada carpeta tiene un README con el resumen del proyecto. Los notebooks (`.ipynb`) se ven directamente en GitHub, con el código, los gráficos y los resultados.
