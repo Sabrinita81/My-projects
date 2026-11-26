@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Los titulares de noticias anticipan al S&amp;P 500? · NLP y FinBERT</title>
+<meta name="description" content="Proyecto de NLP y deep learning: 19.127 titulares financieros, modelos clásicos, redes neuronales y FinBERT para predecir si el S&amp;P 500 sube o baja.">
+<meta name="author" content="Sabrina Benedetto">
+<meta property="og:type" content="article">
+<meta property="og:title" content="¿Los titulares de noticias anticipan al S&amp;P 500? · NLP y FinBERT">
+<meta property="og:description" content="19.127 titulares financieros analizados con spaCy, TF-IDF, redes neuronales y FinBERT. Proyecto de Sabrina Benedetto.">
+<meta property="og:image" content="https://sabrinita81.github.io/My-projects/03-nlp-noticias-sp500/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:url" content="https://sabrinita81.github.io/My-projects/03-nlp-noticias-sp500/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  body{margin:0;background:#f7f5f0;color:#1d2433;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 64px}
+  .eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#1f5f8b;font-weight:700}
+  h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 12px}
+  h2{font-size:1.25rem;margin:32px 0 8px}
+  .lead{color:#5b6475;font-size:1.1rem}
+  img{width:100%;border-radius:10px;border:1px solid #e3dfd5;margin:24px 0}
+  table{border-collapse:collapse;width:100%;background:#fff}
+  th,td{border:1px solid #e3dfd5;padding:8px 12px;text-align:left}
+  th{background:#eef3f7}
+  .best{font-weight:700;color:#1f5f8b}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+  .primary{background:#1d2433;color:#fff}
+  .ghost{border:1px solid #1d2433;color:#1d2433}
+  footer{margin-top:40px;color:#5b6475;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">NLP · Deep learning · FinBERT</div>
+  <h1>¿Los titulares de noticias anticipan al S&amp;P 500?</h1>
+  <p class="lead">¿Se puede predecir si el índice S&amp;P 500 sube o baja en un día a partir de los titulares de noticias financieras de ese día?</p>
+
+  <img src="preview.png" alt="Titulares vs. volatilidad del S&amp;P 500, 2008-2024">
+
+  <h2>Datos</h2>
+  <p>Dataset de Kaggle con <strong>19.127 titulares</strong> de noticias financieras y el precio de cierre diario del S&amp;P 500. Clases balanceadas: 54 % de días de suba y 46 % de baja.</p>
+
+  <h2>Método</h2>
+  <ul>
+    <li><strong>Procesamiento del texto:</strong> limpieza, tokenización y lematización con spaCy, comparada con NLTK.</li>
+    <li><strong>Exploración:</strong> nubes de palabras, palabras que diferencian los días de suba y de baja, y bigramas.</li>
+    <li><strong>Análisis de sentimiento</strong> con VADER.</li>
+    <li><strong>Modelos:</strong> TF-IDF + regresión logística, redes neuronales (MLP) y FinBERT con fine-tuning.</li>
+  </ul>
+
+  <h2>Resultados</h2>
+  <table>
+    <tr><th>Modelo</th><th>Accuracy</th></tr>
+    <tr><td>Regresión logística (TF-IDF)</td><td>0,58</td></tr>
+    <tr><td>Red neuronal MLP</td><td>0,55</td></tr>
+    <tr><td>Red neuronal ajustada</td><td>0,56</td></tr>
+    <tr class="best"><td>FinBERT</td><td>0,59</td></tr>
+  </table>
+  <p>El vocabulario sí se asocia al mercado: "record", "rally" y "gain" aparecen más en días de suba, y "fall", "drop" y "bear" en días de baja. Pero la señal es débil para predecir, como anticipa la teoría de mercados eficientes: buena parte de la información de los titulares ya está en los precios.</p>
+
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/Sabrinita81/My-projects/blob/main/03-nlp-noticias-sp500/nlp_noticias_sp500.ipynb">Ver el notebook completo</a>
+    <a class="btn ghost" href="https://github.com/Sabrinita81/My-projects">Ver todos mis proyectos</a>
+  </div>
+
+  <footer>Sabrina Benedetto · Economista · Ciencia de datos</footer>
+</div>
+</body>
+</html>
